@@ -1,0 +1,8 @@
+references:
+  - "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)"
+
+generations:
+  - name: "Second Generation (348)"
+    start_year: 2016
+    end_year: 2020
+    description: "Roadster built by Mazda in Hiroshima on the ND MX-5's platform, with FIAT's 1.4 L MultiAir turbo engine."
