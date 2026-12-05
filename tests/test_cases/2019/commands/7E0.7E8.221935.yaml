@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221935
+test_cases:
+- expected_values:
+    Fiat_INT_MANIFOLD_AIR_T: 35
+  response: 7E805621935004B
+- expected_values:
+    Fiat_INT_MANIFOLD_AIR_T: 36
+  response: 7E805621935004C
+- expected_values:
+    Fiat_INT_MANIFOLD_AIR_T: 37
+  response: 7E805621935004D
+- expected_values:
+    Fiat_INT_MANIFOLD_AIR_T: 38
+  response: 7E805621935004E
+- expected_values:
+    Fiat_INT_MANIFOLD_AIR_T: 41
+  response: '7E8056219350051'

@@ -1,0 +1,7 @@
+command_id: 7E0.7E8.221997
+test_cases:
+- expected_values:
+    Fiat_CMD_POWER: 98.82353
+  response: |-
+    7E8100B621997FCEBFD
+    7E821AFFEB700940000
